@@ -1,5 +1,7 @@
 # Task API
 
+[![CI](https://github.com/osamaalkhteeb/task-api/actions/workflows/ci.yml/badge.svg)](https://github.com/osamaalkhteeb/task-api/actions/workflows/ci.yml)
+
 A REST API for personal task management, built the way a client project should be built: JWT login, per-user data isolation, database migrations, validation, consistent error responses, integration tests against a real PostgreSQL, and a one-command Docker setup.
 
 **Stack:** Java 21, Spring Boot 4, Spring Security (JWT), Spring Data JPA, PostgreSQL 17, Flyway, springdoc OpenAPI, Testcontainers, Docker.
